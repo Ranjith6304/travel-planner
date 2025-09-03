@@ -1,8 +1,5 @@
 <h1 align="center">🧭 PathPlot – Travel Planner</h1>
 
-<p align="center">
-  <img src="/public/screenshot-for-readme.png" alt="Demo App Screenshot" />
-</p>
 
 ---
 
@@ -48,9 +45,4 @@
 - GitHub OAuth App (Client ID & Secret)  
 - Google Maps API Key (optional)
 
-### 📁 Setup Instructions
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/ChetanAnandaReddyKukutla/PathPlot-TravelPlanner.git
-   cd PathPlot-TravelPlanner
